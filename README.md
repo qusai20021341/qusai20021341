@@ -1,7 +1,7 @@
 ![](https://komarev.com/ghpvc/?username=fadihattab&label=Profile+Views)
-# Hi, I'm Fadi Hattab 👋
+# Hi, I'm Qusai Alzmaily 👋
 
-## AWS Solutions Architect | Full Stack Developer | IT Trainer
+## Computer Engineer | Full Stack Developer
 
 ## Tech Stack
 
