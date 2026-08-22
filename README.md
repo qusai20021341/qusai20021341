@@ -1,59 +1,47 @@
-![](https://komarev.com/ghpvc/?username=fadihattab&label=Profile+Views)
+![](https://komarev.com/ghpvc/?username=qusai20021341&label=Profile%20Views&color=0e75b6)
+
 # Hi, I'm Qusai Alzmaily 👋
 
-## Computer Engineer | Full Stack Developer
+### Computer Engineer | Full Stack Developer
 
-## Tech Stack
+I'm a Computer Engineering student and Full Stack Developer passionate about building modern web applications and learning how real-world software systems are designed and developed.
+
+My main focus is .NET backend development and React frontend development, with experience working with databases, REST APIs, authentication, and full-stack applications.
+
+---
+
+## 🛠️ Tech Stack
 
 <p align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/flutter-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="50" title=".NET"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="50" title="React"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="50" title="Node.js"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="50" title="SQL Server"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="50" title="PostgreSQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="50" title="MongoDB"/>
 </p>
 
-### Technologies
+### Main Technologies
 
-- Flutter
+- .NET / ASP.NET Core
+- Entity Framework Core
 - React
-- Node.js
-- PHP
-- AWS
-- WordPress
-
----
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fadihattab&show_icons=true&theme=tokyonight) ![GitHub Streak](https://streak-stats.demolab.com?user=fadihattab&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fadihattab&layout=compact&theme=tokyonight)
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=fadihattab&theme=tokyo-night)](https://github.com/fadihattab)
-
-### Connect with me
-
-- LinkedIn: https://linkedin.com/in/yourprofile
-- Website: https://yourwebsite.com
-
-## Featured Projects
-
-### 📱 Flutter Weather App
-
-Real-time weather application built with Flutter and REST APIs.
-
-🔗 https://github.com/fadihattab/flutter-weather-app
+- Node.js / Express
+- SQL Server
+- PostgreSQL
+- MongoDB
 
 ---
 
-### 🛒 MERN E-Commerce Store
 
-Full-stack e-commerce application using MongoDB, Express, React, and Node.js.
+## 📫 Connect With Me
 
-🔗 https://github.com/fadihattab/mern-store
+<p align="left">
+  <a href="https://github.com/qusai20021341">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 
----
-
-### 🎓 Moodle LMS Platform
-
-Customized Moodle learning management system with cloud deployment.
-
-🔗 https://github.com/fadihattab/moodle-project
+  <a href="https://www.linkedin.com/in/qusai-al-zmaily/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
