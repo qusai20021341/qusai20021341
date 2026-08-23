@@ -4,7 +4,7 @@
 
 ### Computer Engineer | Full Stack Developer
 
-I'm a Computer Engineering student and Full Stack Developer passionate about building modern web applications and learning how real-world software systems are designed and developed.
+I'm a Computer Engineering and Full Stack Developer passionate about building modern web applications and learning how real-world software systems are designed and developed.
 
 My main focus is .NET backend development and React frontend development, with experience working with databases, REST APIs, authentication, and full-stack applications.
 
